@@ -33,7 +33,7 @@ I learn blue-team security by doing: investigating incidents in Splunk and ELK, 
 | [DSA-LABS](https://github.com/abdulrehmanashfaq/DSA-LABS) | Data Structures & Algorithms course labs (C++) |
 | [coding-leetcode-](https://github.com/abdulrehmanashfaq/coding-leetcode-) | LeetCode problem solutions (C++) |
 | [Artifical-Intelligence](https://github.com/abdulrehmanashfaq/Artifical-Intelligence) | Artificial Intelligence course labs (Python) |
-| [Assembly-Project-Dos-BOX-](https://github.com/abdulrehmanashfaq/Assembly-Project-Dos-BOX-) | 8086 Assembly project run in DOSBox |
+| [Assembly-Project-Dos-BOX-](https://github.com/abdulrehmanashfaq/Assembly-Project-Dos-BOX-) | VaultASM: file encryption and decryption tool in 8086 Assembly, run in DOSBox |
 
 ## 📫 Connect
 
